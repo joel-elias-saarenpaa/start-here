@@ -1,1 +1,7 @@
-# start-here
+# Start Here
+
+Welcome to my GitHub page! This is my secondary GitHub account, where I have collected my personal project and -coursework highlights.
+
+## Projects
+
+- [applying-math-and-physics-in-game-engines](https://github.com/joel-elias-saarenpaa/applying-math-and-physics-in-game-engines)
