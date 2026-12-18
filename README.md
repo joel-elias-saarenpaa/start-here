@@ -6,3 +6,4 @@ Welcome to my GitHub page! This is my secondary GitHub account, where I have col
 
 - [applying-math-and-physics-in-game-engines](https://github.com/joel-elias-saarenpaa/applying-math-and-physics-in-game-engines)
 - [machine-learning](https://github.com/joel-elias-saarenpaa/machine-learning)
+- [graphics-abstraction-library](https://github.com/joel-elias-saarenpaa/graphics-abstraction-library)
