@@ -1,6 +1,6 @@
 # Start Here
 
-Welcome to my GitHub page! This is my secondary GitHub account, where I have collected my personal project and -coursework highlights.
+Welcome to my GitHub page! This is my secondary GitHub account, where I have collected my personal project and coursework highlights.
 
 ## Projects
 
